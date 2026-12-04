@@ -1,0 +1,8 @@
+# Requires Python 3.14.0
+numpy==2.5.4
+pandas==3.1.1
+duckdb==2.0.1
+pandasql==0.7.3
+scikit-learn==1.9.0
+matplotlib==3.10.8
+seaborn==0.13.2
